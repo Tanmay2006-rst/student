@@ -1,4 +1,4 @@
-class Student {
+class javapipeline {
 
     int studentId;
     String name;
